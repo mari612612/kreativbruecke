@@ -39,7 +39,7 @@ export default function UeberUns() {
                 kreatives und keramisches Gestalten als Werkzeug für
                 Begegnung, Teilhabe und persönliche Entfaltung nutzt. Wir
                 glauben: Wenn Menschen gemeinsam mit ihren Händen arbeiten,
-                entstehen nicht nur Objekte aus Ton – es entstehen
+                entstehen nicht nur bemalte Keramiken – es entstehen
                 Beziehungen, Vertrauen und neue Perspektiven.
               </p>
             </div>
@@ -109,8 +109,8 @@ export default function UeberUns() {
                     Kreativbrücke e.V. ins Leben gerufen.
                   </p>
                   <p>
-                    Kreativbrücke e.V. befindet sich gerade erst in der
-                    Gründung – und schon jetzt sind wir nicht allein: Erste
+                    Kreativbrücke e.V. befindet sich gerade in der
+                    Startphase – und schon jetzt sind wir nicht allein: Erste
                     Unterstützer:innen und Ehrenamtliche bringen sich mit
                     ihrer Zeit, ihrem Wissen und ihrer Energie ein und
                     helfen uns, aus der Idee einen lebendigen Verein zu
@@ -164,8 +164,8 @@ export default function UeberUns() {
               <p>
                 Als eingetragener, gemeinnütziger Verein arbeiten wir nicht
                 gewinnorientiert. Mitgliedsbeiträge, Spenden und Fördergelder
-                fließen direkt in Materialien, Werkstattmieten, den Auf- und
-                Ausbau von Brennöfen sowie in Programme, die Teilnahme
+                fließen direkt in Material, Brennleistung und Ateliernutzung
+                sowie in Programme, die Teilnahme
                 unabhängig vom Geldbeutel ermöglichen.
               </p>
             </div>
