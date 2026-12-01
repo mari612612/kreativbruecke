@@ -49,8 +49,8 @@ export default function Home() {
             className="animate-fade-up mt-6 max-w-xl text-lg leading-relaxed text-navy/80"
             style={{ animationDelay: "260ms" }}
           >
-            Kreativbrücke e.V. schafft Räume, in denen Menschen mit Ton, Farbe
-            und Werkzeug gemeinsam gestalten und dabei einander begegnen.
+            Kreativbrücke e.V. schafft Räume, in denen Menschen mit Pinsel und Farbe
+            gemeinsam Keramik gestalten und dabei einander begegnen.
             Ob am Anfang oder mit Erfahrung: Bei uns ist jede und jeder
             willkommen.
           </p>

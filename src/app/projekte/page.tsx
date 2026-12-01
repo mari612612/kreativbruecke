@@ -4,7 +4,7 @@ import Link from "next/link";
 export const metadata: Metadata = {
   title: "Projekte",
   description:
-    "Wie Kreativbrücke e.V. starten möchte – erste Ideen für niedrigschwellige, aufsuchende Angebote rund um kreatives Gestalten.",
+    "Wie Kreativbrücke e.V. startet – niedrigschwellige Angebote rund um das gemeinsame Bemalen von Keramik.",
 };
 
 const VORHABEN = [
@@ -13,12 +13,12 @@ const VORHABEN = [
     text: "Wir starten bewusst niedrigschwellig: mit dem Bemalen von Keramik – ganz ohne Vorerfahrung und ohne Töpferscheibe, einfach mit Pinsel und Farbe.",
   },
   {
-    title: "Wir kommen zu euch",
-    text: "Gerade am Anfang möchten wir dorthin gehen, wo unsere Zielgruppe bereits ist – etwa in Seniorenheime, Schulen oder soziale Einrichtungen – und das Angebot direkt vor Ort mitbringen.",
+    title: "Wir laden euch ein",
+    text: "Wir laden Gruppen aus Schulen, Seniorenheimen und sozialen Einrichtungen zum gemeinsamen Keramikbemalen ins Atelier von layers ein – mit Begleitung, Material und allem, was dazugehört.",
   },
   {
-    title: "Bei uns vor Ort",
-    text: "Wer den Weg zu uns gehen kann, ist herzlich eingeladen, in unseren Räumen mitzumachen und andere beim Gestalten zu treffen.",
+    title: "Bezahlbar für Einrichtungen",
+    text: "Viele Einrichtungen haben kein Budget für kreative Angebote. Deshalb finanzieren wir Kursplätze ganz oder teilweise über Spenden, Fördermittel und Mitgliedsbeiträge.",
   },
 ];
 
@@ -34,7 +34,7 @@ export default function Projekte() {
             Wie wir starten wollen
           </h1>
           <p className="mt-6 max-w-2xl text-lg leading-relaxed text-navy/80">
-            Kreativbrücke e.V. befindet sich gerade erst in der Gründung –
+            Kreativbrücke e.V. befindet sich gerade in der Startphase –
             feste Programme gibt es noch nicht. Stattdessen haben wir eine
             klare Vorstellung davon, wie wir anfangen möchten. Diese wächst
             mit den Menschen, die mitmachen.
